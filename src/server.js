@@ -21,4 +21,6 @@ const server = http.createServer(async (req, res) => {
     return res.writeHead(404).end();
 });
 
-server.listen(3333);
+server.listen(3333, null, () => {
+    console.log("Server is running at port 3333")
+});
